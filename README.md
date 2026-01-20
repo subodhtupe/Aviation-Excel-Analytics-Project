@@ -15,4 +15,5 @@ To analyze sales, operations, delivery risk, and SLA performance for a hypotheti
 - Interactive dashboard with slicers 
 - Risk and SLA analysis
 
+
 ## Disclaimer All data is fictional and created for learning and portfolio purposes only. 
